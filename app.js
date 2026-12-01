@@ -1,4 +1,4 @@
-
+// Commentaire inutile pour tester revert
 function ajouterapprenant() {
     const champ = document.getElementById("nom");
     const nom = champ.value.trim();
